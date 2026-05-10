@@ -1,15 +1,15 @@
-# TMDB API + UI Test Exercise
+# TMDB + SauceDemo QA Automation Playground
 
-This is my submission for the QA automation exercise.
+This is a fun QA automation project focused on building a foundational API and UI testing framework with Playwright.
 
-I focused mostly on the API side [ Option 1 ], and also included a lightweight UI test [ Option 2 ] using Playwright.
+It combines API coverage against TMDB with lightweight UI coverage against SauceDemo to practice clean test structure, reusable helpers, and maintainable automation patterns.
 
 ## Tech Stack
 
 - Playwright (TypeScript)
 - Node.js
 
-I used Playwright for both API and UI just to keep things simple and consistent.
+Playwright is used for both API and UI testing to keep the framework consistent and easy to extend.
 
 ## Setup
 
@@ -47,7 +47,7 @@ The tests will automatically use whichever auth method is available.
 ## Notes
 
 - Run tests from the project root (the folder with `package.json` and `playwright.config.ts`).
-- For this project, environment values are stored in `automation-scripts/api-tests/.env`.
+- Environment values are stored in `automation-scripts/api-tests/.env`.
 
 Example:
 
